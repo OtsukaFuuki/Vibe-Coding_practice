@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ハンター×ハンター クイズアプリ
 
-## Getting Started
+ハンター×ハンターのファン向けエンターテイメントクイズアプリです。
 
-First, run the development server:
+## 📖 概要
+
+このアプリは、ハンター×ハンターの世界観を楽しみながら、キャラクターや能力（ネン）に関する知識を試すことができるクイズアプリです。
+
+## ✨ 主な機能
+
+- **カスタマイズ可能なクイズ設定**
+  - クイズ形式（4択/○×）の選択
+  - 問題数（10問/20問/30問）の選択
+  - 編（カテゴリー）の選択
+  - 難易度（初級/中級/上級）の選択
+  - 出題方法（条件指定/ランダム）の選択
+
+- **インタラクティブなクイズ体験**
+  - リアルタイムの正解/不正解フィードバック
+  - スムーズなアニメーション
+  - 進捗とスコアの表示
+
+- **詳細な結果表示**
+  - スコアと正答率の表示
+  - 間違えた問題の一覧と解説
+
+## 🛠️ 技術スタック
+
+- **フレームワーク**: Next.js 16
+- **言語**: TypeScript
+- **スタイリング**: CSS Modules + カスタムCSS
+- **デプロイ**: Vercel
+
+## 📁 プロジェクト構造
+
+```
+hxhquestion/
+├── app/                    # Next.js App Router
+│   ├── page.tsx           # 設定画面（トップページ）
+│   ├── quiz/              # クイズ画面
+│   ├── result/            # 結果画面
+│   └── layout.tsx         # レイアウト
+├── components/            # Reactコンポーネント
+├── data/                  # 問題データ（JSON）
+├── docs/                  # ドキュメント
+│   ├── README.md         # ドキュメント一覧
+│   ├── requirements.md   # 要件定義書
+│   ├── TODO.md          # 開発進捗管理
+│   ├── ARCHITECTURE.md  # アーキテクチャ設計書
+│   ├── DATA_STRUCTURE.md # データ構造定義書
+│   └── DEVELOPMENT.md   # 開発ガイドライン
+├── styles/                # CSS Modules
+├── types/                 # TypeScript型定義
+└── README.md             # このファイル
+```
+
+## 🚀 セットアップ
+
+### 必要な環境
+
+- Node.js 18以上
+- npm / yarn / pnpm / bun
+
+### インストール
+
+```bash
+npm install
+```
+
+### 開発サーバーの起動
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで [http://localhost:3000](http://localhost:3000) を開いてください。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### ビルド
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### 本番環境での起動
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 ドキュメント
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+すべてのドキュメントは [`docs/`](./docs/) ディレクトリにまとめられています。
 
-## Deploy on Vercel
+- **[ドキュメント一覧](./docs/README.md)** - 全ドキュメントへのインデックス
+- [要件定義書](./docs/requirements.md) - プロジェクトの詳細な要件
+- [開発進捗管理](./docs/TODO.md) - タスクと進捗状況
+- [アーキテクチャ設計書](./docs/ARCHITECTURE.md) - システム設計の詳細
+- [データ構造定義書](./docs/DATA_STRUCTURE.md) - 問題データの構造
+- [開発ガイドライン](./docs/DEVELOPMENT.md) - コーディング規約とベストプラクティス
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 開発フェーズ
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Phase 1**: 基盤構築
+2. **Phase 2**: データ管理
+3. **Phase 3**: クイズ機能実装
+4. **Phase 4**: スタイリング
+5. **Phase 5**: テスト・調整
+
+詳細は [開発進捗管理（TODO）](./docs/TODO.md) を参照してください。
+
+## 📝 ライセンス
+
+このプロジェクトは個人利用のためのものです。
+
+## 🙏 謝辞
+
+本アプリは「ハンター×ハンター」（冨樫義博 著）のファンアプリです。

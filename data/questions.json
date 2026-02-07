@@ -1,0 +1,261 @@
+{
+  "questions": [
+    {
+      "id": "q001",
+      "question": "ゴンの父親の名前は？",
+      "choices": [
+        "ジン・フリークス",
+        "キルア・ゾルディック",
+        "クラピカ",
+        "レオリオ"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "ゴンの父親はジン・フリークスです。ゴンはハンター試験を受ける目的の一つとして、父親に会うことを目指していました。",
+      "tags": {
+        "characters": ["ゴン", "ジン・フリークス"]
+      }
+    },
+    {
+      "id": "q002",
+      "question": "ネンは生命エネルギーである。",
+      "choices": [
+        "○",
+        "×"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "ネン（念）は生命エネルギーであり、ハンター×ハンターの世界における超能力の基礎となる概念です。",
+      "tags": {
+        "abilities": ["ネン"]
+      }
+    },
+    {
+      "id": "q003",
+      "question": "キルアが使用するネンの系統は？",
+      "choices": [
+        "変化系",
+        "操作系",
+        "放出系",
+        "具現化系"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "intermediate",
+      "category": "ヨークシン編",
+      "explanation": "キルアは変化系のネン使いです。電気を操る能力「神速」を使用します。",
+      "tags": {
+        "characters": ["キルア"],
+        "abilities": ["ネン", "変化系", "神速"]
+      }
+    },
+    {
+      "id": "q004",
+      "question": "グリードアイランドで、ゴンが最初に取得したカードの名前は？",
+      "choices": [
+        "同行",
+        "磁力",
+        "一坪の海岸線",
+        "リターン"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "advanced",
+      "category": "グリードアイランド編",
+      "explanation": "ゴンが最初に取得したカードは「磁力」です。このカードは特定の人物の元へ瞬間移動できるカードです。",
+      "tags": {
+        "characters": ["ゴン"],
+        "abilities": ["グリードアイランド"]
+      }
+    },
+    {
+      "id": "q005",
+      "question": "クラピカのネンの系統は？",
+      "choices": [
+        "具現化系",
+        "操作系",
+        "特質系",
+        "強化系"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "クラピカは具現化系のネン使いです。鎖を具現化する能力を持っています。",
+      "tags": {
+        "characters": ["クラピカ"],
+        "abilities": ["ネン", "具現化系"]
+      }
+    },
+    {
+      "id": "q006",
+      "question": "幻影旅団の団長の名前は？",
+      "choices": [
+        "クロロ・ルシルフル",
+        "ヒソカ",
+        "ウボォーギン",
+        "シズク"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ヨークシン編",
+      "explanation": "幻影旅団の団長はクロロ・ルシルフルです。非常に強力なネン使いで、特質系の能力を持っています。",
+      "tags": {
+        "characters": ["クロロ・ルシルフル", "幻影旅団"]
+      }
+    },
+    {
+      "id": "q007",
+      "question": "ネンの系統は全部で6つある。",
+      "choices": [
+        "○",
+        "×"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "ネンの系統は6つあります：強化系、変化系、放出系、操作系、具現化系、特質系です。",
+      "tags": {
+        "abilities": ["ネン"]
+      }
+    },
+    {
+      "id": "q008",
+      "question": "グリードアイランドの制作者は？",
+      "choices": [
+        "ジン・フリークス",
+        "キルア・ゾルディック",
+        "クラピカ",
+        "レオリオ"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "intermediate",
+      "category": "グリードアイランド編",
+      "explanation": "グリードアイランドはジン・フリークスが制作したゲームです。",
+      "tags": {
+        "characters": ["ジン・フリークス"],
+        "abilities": ["グリードアイランド"]
+      }
+    },
+    {
+      "id": "q009",
+      "question": "キメラアント編で、メルエムの能力「王」の特徴は？",
+      "choices": [
+        "食べた相手の能力を吸収できる",
+        "時間を止められる",
+        "空間を歪められる",
+        "全ての攻撃を無効化できる"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "advanced",
+      "category": "キメラアント編",
+      "explanation": "メルエムの能力「王」は、食べた相手の能力を吸収できる能力です。",
+      "tags": {
+        "characters": ["メルエム"],
+        "abilities": ["王"]
+      }
+    },
+    {
+      "id": "q010",
+      "question": "レオリオのネンの系統は？",
+      "choices": [
+        "強化系",
+        "放出系",
+        "操作系",
+        "具現化系"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "レオリオは強化系のネン使いです。拳を強化して攻撃する能力を持っています。",
+      "tags": {
+        "characters": ["レオリオ"],
+        "abilities": ["ネン", "強化系"]
+      }
+    },
+    {
+      "id": "q011",
+      "question": "ヒソカは操作系のネン使いである。",
+      "choices": [
+        "○",
+        "×"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "intermediate",
+      "category": "ヨークシン編",
+      "explanation": "ヒソカは変化系のネン使いです。「伸縮自在の愛」という能力を使用します。",
+      "tags": {
+        "characters": ["ヒソカ"],
+        "abilities": ["ネン", "変化系", "伸縮自在の愛"]
+      }
+    },
+    {
+      "id": "q012",
+      "question": "グリードアイランドで、ゴンが使用した「ジャジャンケン」の正式名称は？",
+      "choices": [
+        "ジャジャンケン",
+        "グー・チョキ・パー",
+        "石・ハサミ・紙",
+        "グー・チョキ・パー・ジャジャンケン"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "intermediate",
+      "category": "グリードアイランド編",
+      "explanation": "ゴンが使用する能力「ジャジャンケン」は、グー・チョキ・パーを組み合わせた必殺技です。",
+      "tags": {
+        "characters": ["ゴン"],
+        "abilities": ["ジャジャンケン"]
+      }
+    },
+    {
+      "id": "q013",
+      "question": "キメラアント編で、ゴンが覚醒した状態の名前は？",
+      "choices": [
+        "大人ゴン",
+        "覚醒ゴン",
+        "最強ゴン",
+        "完全体ゴン"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "advanced",
+      "category": "キメラアント編",
+      "explanation": "キメラアント編で、ゴンは「大人ゴン」という状態に覚醒しました。これは未来の自分と引き換えに強大な力を得た状態です。",
+      "tags": {
+        "characters": ["ゴン"],
+        "abilities": ["大人ゴン"]
+      }
+    },
+    {
+      "id": "q014",
+      "question": "ハンター試験の最終試験で、ゴンが対戦した相手は？",
+      "choices": [
+        "キルア",
+        "クラピカ",
+        "レオリオ",
+        "ヒソカ"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "ハンター試験の最終試験で、ゴンはキルアと対戦しました。",
+      "tags": {
+        "characters": ["ゴン", "キルア"]
+      }
+    },
+    {
+      "id": "q015",
+      "question": "ネンの基礎となる4つの行は、点・絶・練・発である。",
+      "choices": [
+        "○",
+        "×"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "beginner",
+      "category": "ハンター試験編",
+      "explanation": "ネンの基礎となる4つの行は、点（テン）、絶（ゼツ）、練（レン）、発（ハツ）です。",
+      "tags": {
+        "abilities": ["ネン"]
+      }
+    }
+  ]
+}
+

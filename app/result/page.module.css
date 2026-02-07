@@ -1,0 +1,85 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--spacing-md);
+  animation: fadeIn 0.5s ease-out;
+  min-height: calc(100vh - 200px);
+  max-height: calc(100vh - 200px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.loading {
+  text-align: center;
+  padding: var(--spacing-xl);
+  font-size: var(--font-size-lg);
+  color: var(--color-text-light);
+}
+
+.scoreCard {
+  margin-bottom: var(--spacing-xs);
+  animation: scaleIn 0.5s ease-out;
+  background-color: var(--color-surface);
+  flex-shrink: 0;
+  padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+.scoreHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-xs);
+}
+
+.title {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.scoreMain {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-xs);
+}
+
+.scoreNumber {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.scoreDivider {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-light);
+}
+
+.scoreTotal {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-light);
+}
+
+.scoreRate {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.actions {
+  margin-top: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  flex-shrink: 0;
+}
+
+/* モバイル */
+@media (max-width: 767px) {
+  .scoreNumber {
+    font-size: var(--font-size-3xl);
+  }
+}
+
